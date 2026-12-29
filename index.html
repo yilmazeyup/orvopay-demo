@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0E1A33" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>OrvoPay</title>
+    <link rel="icon" href="/orvopay-demo/icon.svg" type="image/svg+xml" />
+    <style>
+      .opening {
+        box-sizing: border-box;
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        padding: 24px;
+        background: #0e1a33;
+        color: #c9d1e0;
+        font: 16px/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+      .opening img {
+        width: 72px;
+        height: 72px;
+      }
+      .opening p {
+        margin: 0;
+        max-width: 26em;
+      }
+      .opening progress {
+        width: 220px;
+        height: 6px;
+        accent-color: #518ffd;
+      }
+      .opening button {
+        padding: 12px 20px;
+        border: 0;
+        border-radius: 10px;
+        background: #085afd;
+        color: #fff;
+        font: 600 16px system-ui, sans-serif;
+      }
+      .opening [hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="strip"></div>
+    <div id="root">
+      <main class="opening">
+        <img src="/orvopay-demo/icon.svg" alt="OrvoPay" />
+        <p id="status" role="status"></p>
+        <progress id="progress" max="1" value="0"></progress>
+        <button id="again" type="button" hidden></button>
+      </main>
+    </div>
+    <script type="module" src="/orvopay-demo/page-f038e587.js"></script>
+  </body>
+</html>
